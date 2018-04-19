@@ -1,4 +1,4 @@
-Background
+## Background
 
 A good amount of people have pets today as their close company, and due to long hours of workings and studying, these folks miss their pets during the day. However, they can’t afford the time to travel back to play with their pets or walk pets. Even though monitoring camera has become more accessible and cheap, cameras are limited to providing feedback or interaction.
 
