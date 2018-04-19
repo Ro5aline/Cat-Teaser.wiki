@@ -24,6 +24,8 @@ Software side: Decide to use blynk VS use camera do video streaming
 
 2.Tested Blynk
 
+![](https://github.com/Ro5aline/CatTeaser/blob/master/844dc9b6832a0fb8de7ed2d0e5cec5a8_original.png)
+
 Started to look into the configuration of the system: wifi connection, Blynk server, iOS App
 
 Might not engage sensors depends on the implementation and testing results.
