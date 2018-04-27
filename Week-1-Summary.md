@@ -2,13 +2,13 @@
 
 **CS 5424: Interactive Device**
 
-**Lab4: Digital Timer**
+**Final Project Week 1 Summary**
 
 **Jieneng Yang**
 
 **Wanlin Li**
 
-**04/04/2018**
+**04/19/2018**
 
 ### What was this week's goal?
 
