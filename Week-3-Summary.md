@@ -30,6 +30,8 @@ https://youtu.be/74xW19q7xxI
 
 4. The system has been integrated together and working properly reach 90% of desired performance.
 
+![](https://github.com/Ro5aline/Cat-Teaser/blob/master/1.jpeg)
+![](https://github.com/Ro5aline/Cat-Teaser/blob/master/2.jpeg)
 ### What is the challenge?
 
 1. The servo testings are the main challenge, the servos can move left and right without friction, but we experienced difficulties moving the servos upwards, it seems to be the flaws with the robotic arm mechanism, we have tried to solve by reassembling or replacing the parts, but the range of the motion is under still limited in verticle space.
