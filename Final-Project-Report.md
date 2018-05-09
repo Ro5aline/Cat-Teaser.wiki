@@ -23,12 +23,12 @@ From the design perspective to analyze the problem, it becomes the question to u
 ![](https://github.com/Ro5aline/Cat-Teaser/blob/master/vp.png)
 Figure 1. 0 Verplank Diagramapproachesototype
 
-The development phase we have tried multiple approach to solve the problem in different ways, here are some things we have experimented throughout the last month, and the final project is achieved during the expo day.
+The development phase we have tried multiple approaches to solve the problem in different ways, here are some things we have experimented throughout the last month, and the final project is achieved during the expo day.
 ![](https://github.com/Ro5aline/Cat-Teaser/blob/master/Snip20180508_15.png)
 ![](https://github.com/Ro5aline/Cat-Teaser/blob/master/Snip20180508_16.png)
 
 Original System Integration
-https://github.com/Ro5aline/Cat-Teaser/blob/master/System.png
+![](https://github.com/Ro5aline/Cat-Teaser/blob/master/System.png)
 
 Final System Integration
 ![](https://github.com/Ro5aline/Cat-Teaser/blob/master/Group%203.png)
