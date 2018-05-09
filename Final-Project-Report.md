@@ -27,8 +27,24 @@ The development phase we have tried multiple approaches to solve the problem in 
 ![](https://github.com/Ro5aline/Cat-Teaser/blob/master/Snip20180508_15.png)
 ![](https://github.com/Ro5aline/Cat-Teaser/blob/master/Snip20180508_16.png)
 
-Original System Integration
+The main challenge in the project was the video streaming display on BLynk, for system integration, it was extremely time-consuming and challenging to set up through the terminal, I did find a Docker file to set the Raspberry Pi camera using libraries do it as RTSP, but USB webcam can't be reached in such way, so we tried every approach we can possibly find. Most mjpg-streamer works for IP camera like Raspberry PI. The RTSP local streaming finally worked, and Blynk can get the data through wifi and upload that to the cloud. So the user is able to use the APP to play with the cat wherever wifi is connected. 
+
+And another potential flaw is the moving speed in manual mode cannot be adjusted due to the Blynk built-in connection, we can slow down the motion in auto mode.
+
+**Original System Integration**
 ![](https://github.com/Ro5aline/Cat-Teaser/blob/master/System.png)
 
-Final System Integration
+**Final System Integration**
 ![](https://github.com/Ro5aline/Cat-Teaser/blob/master/Group%203.png)
+
+## Appendix
+Arduino code on MKR1000 (sensor and Blynk)
+
+https://github.com/Ro5aline/Cat-Teaser/blob/master/es_proj.ino
+
+Arduino code on UNO3(motor)
+
+https://github.com/Ro5aline/Cat-Teaser/blob/master/ServoPinMode.ino
+
+## Video Demo
+https://youtu.be/mq3M1CXoO94
