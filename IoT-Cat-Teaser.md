@@ -1,3 +1,5 @@
+## Background
+
 A good amount of people have pets today as their close company, and due to long hours of workings and studying, these folks miss their pets during the day. However, they can’t afford the time to travel back to play with their pets or walk pets. Even though monitoring camera has become more accessible and cheap, cameras are limited to providing feedback or interaction.
 
 We want to help these pet owners get with play with the cat even in distant location. It is going to be helpful for improving cat owners mood throughout the day as well, lower the anxiety level and helps to get rid of some concerns by the cat. Proposal
