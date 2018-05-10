@@ -46,5 +46,9 @@ Arduino code on UNO3(motor)
 
 https://github.com/Ro5aline/Cat-Teaser/blob/master/ServoPinMode.ino
 
+Circuit Diagram
+
+![](https://github.com/Ro5aline/Cat-Teaser/blob/master/Embeded.png)
+
 ## Video Demo
 https://youtu.be/mq3M1CXoO94
